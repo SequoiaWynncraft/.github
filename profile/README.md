@@ -1,41 +1,13 @@
-<div align="center">
+# Sequoia
 
-# 🌲 Sequoia
+Sequoia is a guild on [Wynncraft](https://wynncraft.com), the Minecraft MMORPG. We write our own mod, map, website and game.
 
-**Quality-of-life mods & tools for Wynncraft**
+[Website](https://seqwawa.com) | [Map](https://map.seqwawa.com) | [Leaf](https://leaf.seqwawa.com) | [Discord](https://discord.gg/seq)
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-</div>
-
-<br>
-
-<div align="center">
-
-We build mods, maps, and utilities that make the Wynncraft experience jollyer - for our guild and the community as a whole.
-From qol improvements to low-level tooling - if it helps the community, we're interested.
-
-</div>
-
-<br>
-
-## ── Open Source Projects ──
-
-<div align="center">
-
-| | Repository | Description | Stack |
-|:-:|:--|:--|:-:|
-| 🗺️ | [**sequoia-map**](https://github.com/OneNoted/sequoia-map) | Interactive map with war/player tracking | ![Rust](https://img.shields.io/badge/Rust-fab387?style=flat-square&logo=rust&logoColor=1e1e2e) |
-| 🌲 | [**sequoia-mod**](https://github.com/SequoiaWynncraft/sequoia-mod) | Sequoia's utilities mod | ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white) |
-| 🎄 | [**sequoia-web**](https://github.com/SequoiaWynncraft/sequoia-web) | Sequoia's website | ![Svelte](https://img.shields.io/badge/Svelte-%23FF3E00.svg?logo=svelte&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-fab387?style=flat-square&logo=rust&logoColor=1e1e2e) | 
-</div>
-
-<br>
-
-<div align="center">
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-*Sequoia, rooted in purpose.* 
-
-</div>
+| Project | What it does | Written in |
+| --- | --- | --- |
+| [Sequoia-mod](https://github.com/SequoiaWynncraft/Sequoia-mod) | Fabric mod with the guild chat bridge, party finder, raid profiles and war planning | Java |
+| [sequoia-map](https://github.com/OneNoted/sequoia-map) | Live territory map with wars, history and a claims editor | Rust |
+| [sequoia-site](https://github.com/notes-supply/sequoia-site) | Our website: guild events and statistics for players and guilds | [Blood](https://blood-lang.org) |
+| [leaf](https://github.com/notes-supply/leaf) | The guild's currency and the browser game around it | TypeScript |
+| sequoia-backend (not public yet) | The API, chat bridge and Discord bot behind all of it | [Blood](https://blood-lang.org) |
